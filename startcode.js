@@ -3,7 +3,7 @@
 // die AKTUELLE Datei laedt und nicht eine alte gecachte Version. Nach dem Laden
 // muss in der Konsole "DERCODEAD BUILD ..." erscheinen. Fehlt sie -> alter Cache.
 console.log(
-  "%c DERCODEAD BUILD 2026-12-29 · #46 (STARTCODE: Code und Lebenslauf-Bilder liegen zusammen im GitHub-Projekt startcode) · #45 (LEBENSLAUF-KAMERAFAHRT: bei jedem Besuch der Seite zieht das Hintergrundbild von 145 % auf 100 % zurueck, danach faehrt das Panel rein) · #44 (LEBENSLAUF: das 3D-Bild liegt als Hintergrund hinter dem Panel und blendet weich ein, eigener Ausschnitt fuers Handy; das Panel ist Milchglas, die Auswahl bleibt deckend) · #43 (OTHER WORKS: Galerie ist auch auf Desktop-Breite sichtbar -- ein Abstandsblock schob sie zwischen 480 und 1919 px Fensterbreite unter den Bildschirmrand; in niedrigen Fenstern rueckt sie nach oben bzw. wird kleiner, statt unter dem Controller zu liegen) · #42 (VIDEOS: laufen nach jedem Seitenwechsel wieder von selbst, auch nach dem CD-Uebergang; beim Zurueckkommen spielen sie dort weiter, wo sie standen) · #41 (CD-UEBERGANG Projektseite <-> Case Study: Text raus, Seite zoomt aus und wird zur CD mit der Seite als Cover, CD wechselt, Zoom auf die neue Seite, Text rein; Bild in Echtzeit berechnet; Rueckfall auf den bisherigen Wechsel ohne WebGL2 / bei reduzierter Bewegung) · #40 (CASE-STUDY-FIX: X auf der Case Study -> Kreis wird wirklich wieder zur Pille mit Pfeilen; Hinweg rollt die Pfeile aus der offenen Pille raus statt vom Rad. Ursache: Aufraeumen beim Seitenwechsel stoppte die laufende Animation) · #39 (CASE STUDY: Pille wird zum Kreis mit X -- Pfeile rollen raus, Huelle + Innenflaeche im Gleichschritt; X fuehrt zur Projektseite zurueck, Kreis wird wieder zur Pille) · #38 (Case Study angebunden: Barba-Absicherung, Zurueck auf Projektseite mit offener Pille) · #37 (SKALIERUNG: Rueckweg + Weiter landen bei jeder Fenstergroesse/jedem Breakpoint exakt auf der Karte [Landeplatz live gemessen statt gemerkt]; Resize waehrend Weiter wird vor dem Gleiten nachgezogen; offene Pille passt sich auf Projektseiten beim Skalieren an) · #36 (GALERIE-FIX: Projekt-Galeriebilder immer volle Zellenbreite, gegen schmale Bilder in iOS-Safari beim Erstbesuch) · #35 (PROJEKT-NAVIGATION: Weiter/Zurueck auf der Projektseite -> Home -> Slider ein Projekt weiter -> Oeffnen-Morph ins naechste Projekt; eigenes Tempo-Profil fuer X vs. Weiter [PROJECT_NAV]; Rueckweg in ueberlappenden Phasen mit Easing; Nachbarkarten kommen beim Rueckweg gespiegelt zurueck) ",
+  "%c DERCODEAD BUILD 2026-12-29 · #48 (LEBENSLAUF-BILD kommt direkt aus Webflow: Klassen bg-image_comtainer und bg-iamge auf der Seite Background) · #45 (LEBENSLAUF-KAMERAFAHRT: bei jedem Besuch der Seite zieht das Hintergrundbild von 145 % auf 100 % zurueck, danach faehrt das Panel rein) · #44 (LEBENSLAUF: das 3D-Bild liegt als Hintergrund hinter dem Panel und blendet weich ein, eigener Ausschnitt fuers Handy; das Panel ist Milchglas, die Auswahl bleibt deckend) · #43 (OTHER WORKS: Galerie ist auch auf Desktop-Breite sichtbar -- ein Abstandsblock schob sie zwischen 480 und 1919 px Fensterbreite unter den Bildschirmrand; in niedrigen Fenstern rueckt sie nach oben bzw. wird kleiner, statt unter dem Controller zu liegen) · #42 (VIDEOS: laufen nach jedem Seitenwechsel wieder von selbst, auch nach dem CD-Uebergang; beim Zurueckkommen spielen sie dort weiter, wo sie standen) · #41 (CD-UEBERGANG Projektseite <-> Case Study: Text raus, Seite zoomt aus und wird zur CD mit der Seite als Cover, CD wechselt, Zoom auf die neue Seite, Text rein; Bild in Echtzeit berechnet; Rueckfall auf den bisherigen Wechsel ohne WebGL2 / bei reduzierter Bewegung) · #40 (CASE-STUDY-FIX: X auf der Case Study -> Kreis wird wirklich wieder zur Pille mit Pfeilen; Hinweg rollt die Pfeile aus der offenen Pille raus statt vom Rad. Ursache: Aufraeumen beim Seitenwechsel stoppte die laufende Animation) · #39 (CASE STUDY: Pille wird zum Kreis mit X -- Pfeile rollen raus, Huelle + Innenflaeche im Gleichschritt; X fuehrt zur Projektseite zurueck, Kreis wird wieder zur Pille) · #38 (Case Study angebunden: Barba-Absicherung, Zurueck auf Projektseite mit offener Pille) · #37 (SKALIERUNG: Rueckweg + Weiter landen bei jeder Fenstergroesse/jedem Breakpoint exakt auf der Karte [Landeplatz live gemessen statt gemerkt]; Resize waehrend Weiter wird vor dem Gleiten nachgezogen; offene Pille passt sich auf Projektseiten beim Skalieren an) · #36 (GALERIE-FIX: Projekt-Galeriebilder immer volle Zellenbreite, gegen schmale Bilder in iOS-Safari beim Erstbesuch) · #35 (PROJEKT-NAVIGATION: Weiter/Zurueck auf der Projektseite -> Home -> Slider ein Projekt weiter -> Oeffnen-Morph ins naechste Projekt; eigenes Tempo-Profil fuer X vs. Weiter [PROJECT_NAV]; Rueckweg in ueberlappenden Phasen mit Easing; Nachbarkarten kommen beim Rueckweg gespiegelt zurueck) ",
   "background:#111;color:#39FF14;font-weight:bold;padding:2px 6px;border-radius:3px"
 );
 // ============================================================================
@@ -1629,12 +1629,13 @@ function getEffectiveBackgroundColor(el) {
 // Das 3D-Bild liegt als eigene Ebene INNERHALB der Seite, hinter dem Panel. Dadurch
 // verschwindet es beim Seitenwechsel von selbst mit der alten Seite, und Home /
 // Other Works / Projekte bleiben unveraendert.
-// Die Bilder liegen im selben GitHub-Ordner wie diese Datei. Liegen sie woanders
-// (z.B. Webflow-Assets), hier einfach die beiden Adressen austauschen.
-const LEBENSLAUF_BG = {
-  desktop: "https://cdn.jsdelivr.net/gh/Akinandthet/startcode/lebenslauf-desktop.webp",
-  mobile: "https://cdn.jsdelivr.net/gh/Akinandthet/startcode/lebenslauf-mobile.webp",
-};
+// #48 · Rahmen und Bild kommen aus WEBFLOW (Seite "Background"): bg-image_comtainer > bg-iamge.
+// Der Code spricht genau diese Klassen an, legt den Rahmen hinter das Panel und animiert das Bild.
+// Anderes Bild? Einfach in Webflow austauschen. Die richtig geschriebenen Namen gehen auch,
+// falls die Klassen in Webflow einmal umbenannt werden.
+const LEBENSLAUF_RAHMEN = ".bg-image_comtainer, .bg-image_container";
+const LEBENSLAUF_BILD = "img.bg-iamge, img.bg-image";
+const LEBENSLAUF_SIZES = "max(100vw, 120vh)"; // welche Bildgroesse der Browser aus Webflows Varianten nimmt
 // #45 · KAMERAFAHRT: Bei jedem Besuch der Seite startet das Bild vergroessert, blendet
 // weich ein und zieht auf 100 % zurueck. Erst wenn es fast steht, faehrt das Panel rein.
 // HIER wird das Gefuehl eingestellt:
@@ -1664,34 +1665,42 @@ function playLebenslaufZoom() {
   layer.startMelden();
 }
 // Das Bild auf den anderen Seiten schon leise vorladen, damit die Fahrt beim Klick sofort startet.
-window.addEventListener("load", () => setTimeout(() => {
+window.addEventListener("load", () => setTimeout(async () => {
   if (navigator.connection?.saveData || document.querySelector(".lebenslauf-bg")) return;
-  const handy = window.matchMedia("(max-width: 767px)").matches;
-  new Image().src = handy ? LEBENSLAUF_BG.mobile : LEBENSLAUF_BG.desktop;
+  try {
+    const html = await (await fetch("/background")).text();
+    const bild = new DOMParser().parseFromString(html, "text/html").querySelector(LEBENSLAUF_BILD);
+    if (!bild) return;
+    const vorab = new Image();
+    vorab.sizes = LEBENSLAUF_SIZES;
+    vorab.srcset = bild.getAttribute("srcset") || "";
+    vorab.src = bild.getAttribute("src");
+  } catch (e) {} // klappt das Vorladen nicht, laedt das Bild eben erst beim Klick
 }, 500));
 function initLebenslaufBackground() {
   const page = document.querySelector('[data-barba-namespace="background"]');
   const host = page && page.querySelector(".padding-global");
-  if (!host || host.querySelector(".lebenslauf-bg")) return; // andere Seite oder schon da
-  const layer = document.createElement("picture");
-  layer.className = "lebenslauf-bg";
+  if (!host || page.querySelector(".lebenslauf-bg")) return; // andere Seite oder schon da
+  const layer = page.querySelector(LEBENSLAUF_RAHMEN);
+  const img = layer && layer.querySelector(LEBENSLAUF_BILD);
+  if (!img) return; // kein Bild in Webflow -> Seite bleibt wie frueher
+  layer.classList.add("lebenslauf-bg"); // ab jetzt unsichtbar, bis die Fahrt startet
   layer.setAttribute("aria-hidden", "true");
-  const mobile = document.createElement("source");
-  mobile.media = "(max-width: 767px)";
-  mobile.srcset = LEBENSLAUF_BG.mobile;
-  const img = document.createElement("img");
-  img.alt = "";
-  img.decoding = "async";
+  img.loading = "eager";
+  img.sizes = LEBENSLAUF_SIZES;
+  host.insertBefore(layer, host.firstChild); // hinter das Panel
   // Erst starten, wenn das Bild fertig da ist. Laedt es nicht, bleibt die Seite wie bisher.
   layer.bereit = new Promise((melden) => { layer.startMelden = melden; }); // darauf wartet das Panel
-  img.addEventListener("load", () => {
+  const geladen = () => {
     const los = () => { layer.geladen = true; playLebenslaufZoom(); };
     if (img.decode) img.decode().then(los, los); else los();
-  }, { once: true });
-  img.addEventListener("error", () => layer.startMelden(), { once: true });
-  layer.append(mobile, img);
-  host.insertBefore(layer, host.firstChild);
-  img.src = LEBENSLAUF_BG.desktop;
+  };
+  if (img.complete && img.naturalWidth) {
+    geladen();
+  } else {
+    img.addEventListener("load", geladen, { once: true });
+    img.addEventListener("error", () => layer.startMelden(), { once: true });
+  }
 }
 function initBackgroundTimeline() {
   const container = document.querySelector(".timeline_container-large");
@@ -1836,10 +1845,8 @@ const BOTTOM_OFFSET = 60; // px: beim Klick weiter nach oben (groesser = hoeher,
     replay() {
       const layer = document.querySelector(".lebenslauf-bg.is-loaded");
       if (layer) {
-        layer.style.transition = "none"; // sofort weg, dann wieder weich einblenden
-        layer.classList.remove("is-loaded");
+        layer.classList.remove("is-loaded"); // sofort weg, dann wieder weich einblenden
         void layer.offsetWidth;
-        layer.style.transition = "";
         layer.gestartet = false;
         playLebenslaufZoom();
       }
@@ -3011,26 +3018,46 @@ html.project-detail-open .menu-swap {
 [data-barba-namespace="freie-arbeiten"] > .padding-global {
   height: auto;
 }
-/* #44 · LEBENSLAUF: Hintergrundbild hinter dem Panel, fuellt den ganzen Bildschirm */
-.lebenslauf-bg {
+/* #44 · LEBENSLAUF: Hintergrundbild hinter dem Panel, fuellt den ganzen Bildschirm.
+   #48 · Die Klasse lebenslauf-bg setzt der Code auf den Webflow-Rahmen bg-image_comtainer. */
+[data-barba-namespace="background"] .lebenslauf-bg {
+  display: block;
   position: absolute;
   inset: 0;
   z-index: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  transform: none;
   overflow: hidden;
   opacity: 0;
-  transition: opacity 0.9s ease-out;
   pointer-events: none;
 }
-.lebenslauf-bg.is-loaded {
+[data-barba-namespace="background"] .lebenslauf-bg.is-loaded {
   opacity: 1;
+  transition: opacity 0.9s ease-out;
 }
-.lebenslauf-bg img {
+[data-barba-namespace="background"] .lebenslauf-bg img {
   display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   max-width: none;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  opacity: 1;
   object-fit: cover;
   object-position: 50% 50%;
+}
+/* Handy: Ausschnitt etwas nach links, damit das Holztablett neben dem Logo liegt */
+@media screen and (max-width: 767px) {
+  [data-barba-namespace="background"] .lebenslauf-bg img {
+    object-position: 40% 50%;
+  }
 }
 /* Das Logo oben links rechnet sich sonst als Gegenfarbe zum Untergrund (mix-blend-mode) und
    wuerde ueber den bunten Papieren gruen/blau. Nur auf dieser Seite bleibt es einfach schwarz. */
