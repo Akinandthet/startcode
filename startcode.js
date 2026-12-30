@@ -3,7 +3,7 @@
 // die AKTUELLE Datei laedt und nicht eine alte gecachte Version. Nach dem Laden
 // muss in der Konsole "DERCODEAD BUILD ..." erscheinen. Fehlt sie -> alter Cache.
 console.log(
-  "%c DERCODEAD BUILD 2026-12-30 · #49 (LEBENSLAUF auf dem Handy: Panel haelt Abstand zum Logo, Menueleiste buendig mit dem Auswahl-Rechteck) · #48 (LEBENSLAUF-BILD kommt direkt aus Webflow: Klassen bg-image_comtainer und bg-iamge auf der Seite Background) · #45 (LEBENSLAUF-KAMERAFAHRT: bei jedem Besuch der Seite zieht das Hintergrundbild von 145 % auf 100 % zurueck, danach faehrt das Panel rein) · #44 (LEBENSLAUF: das 3D-Bild liegt als Hintergrund hinter dem Panel und blendet weich ein, eigener Ausschnitt fuers Handy; das Panel ist Milchglas, die Auswahl bleibt deckend) · #43 (OTHER WORKS: Galerie ist auch auf Desktop-Breite sichtbar -- ein Abstandsblock schob sie zwischen 480 und 1919 px Fensterbreite unter den Bildschirmrand; in niedrigen Fenstern rueckt sie nach oben bzw. wird kleiner, statt unter dem Controller zu liegen) · #42 (VIDEOS: laufen nach jedem Seitenwechsel wieder von selbst, auch nach dem CD-Uebergang; beim Zurueckkommen spielen sie dort weiter, wo sie standen) · #41 (CD-UEBERGANG Projektseite <-> Case Study: Text raus, Seite zoomt aus und wird zur CD mit der Seite als Cover, CD wechselt, Zoom auf die neue Seite, Text rein; Bild in Echtzeit berechnet; Rueckfall auf den bisherigen Wechsel ohne WebGL2 / bei reduzierter Bewegung) · #40 (CASE-STUDY-FIX: X auf der Case Study -> Kreis wird wirklich wieder zur Pille mit Pfeilen; Hinweg rollt die Pfeile aus der offenen Pille raus statt vom Rad. Ursache: Aufraeumen beim Seitenwechsel stoppte die laufende Animation) · #39 (CASE STUDY: Pille wird zum Kreis mit X -- Pfeile rollen raus, Huelle + Innenflaeche im Gleichschritt; X fuehrt zur Projektseite zurueck, Kreis wird wieder zur Pille) · #38 (Case Study angebunden: Barba-Absicherung, Zurueck auf Projektseite mit offener Pille) · #37 (SKALIERUNG: Rueckweg + Weiter landen bei jeder Fenstergroesse/jedem Breakpoint exakt auf der Karte [Landeplatz live gemessen statt gemerkt]; Resize waehrend Weiter wird vor dem Gleiten nachgezogen; offene Pille passt sich auf Projektseiten beim Skalieren an) · #36 (GALERIE-FIX: Projekt-Galeriebilder immer volle Zellenbreite, gegen schmale Bilder in iOS-Safari beim Erstbesuch) · #35 (PROJEKT-NAVIGATION: Weiter/Zurueck auf der Projektseite -> Home -> Slider ein Projekt weiter -> Oeffnen-Morph ins naechste Projekt; eigenes Tempo-Profil fuer X vs. Weiter [PROJECT_NAV]; Rueckweg in ueberlappenden Phasen mit Easing; Nachbarkarten kommen beim Rueckweg gespiegelt zurueck) ",
+  "%c DERCODEAD BUILD 2026-12-30 · #50 (LEBENSLAUF auf dem Handy: Panel haelt Abstand zum Logo und hat links und rechts gleich viel Rand; Menueleiste ist auf allen Seiten gleich breit) · #48 (LEBENSLAUF-BILD kommt direkt aus Webflow: Klassen bg-image_comtainer und bg-iamge auf der Seite Background) · #45 (LEBENSLAUF-KAMERAFAHRT: bei jedem Besuch der Seite zieht das Hintergrundbild von 145 % auf 100 % zurueck, danach faehrt das Panel rein) · #44 (LEBENSLAUF: das 3D-Bild liegt als Hintergrund hinter dem Panel und blendet weich ein, eigener Ausschnitt fuers Handy; das Panel ist Milchglas, die Auswahl bleibt deckend) · #43 (OTHER WORKS: Galerie ist auch auf Desktop-Breite sichtbar -- ein Abstandsblock schob sie zwischen 480 und 1919 px Fensterbreite unter den Bildschirmrand; in niedrigen Fenstern rueckt sie nach oben bzw. wird kleiner, statt unter dem Controller zu liegen) · #42 (VIDEOS: laufen nach jedem Seitenwechsel wieder von selbst, auch nach dem CD-Uebergang; beim Zurueckkommen spielen sie dort weiter, wo sie standen) · #41 (CD-UEBERGANG Projektseite <-> Case Study: Text raus, Seite zoomt aus und wird zur CD mit der Seite als Cover, CD wechselt, Zoom auf die neue Seite, Text rein; Bild in Echtzeit berechnet; Rueckfall auf den bisherigen Wechsel ohne WebGL2 / bei reduzierter Bewegung) · #40 (CASE-STUDY-FIX: X auf der Case Study -> Kreis wird wirklich wieder zur Pille mit Pfeilen; Hinweg rollt die Pfeile aus der offenen Pille raus statt vom Rad. Ursache: Aufraeumen beim Seitenwechsel stoppte die laufende Animation) · #39 (CASE STUDY: Pille wird zum Kreis mit X -- Pfeile rollen raus, Huelle + Innenflaeche im Gleichschritt; X fuehrt zur Projektseite zurueck, Kreis wird wieder zur Pille) · #38 (Case Study angebunden: Barba-Absicherung, Zurueck auf Projektseite mit offener Pille) · #37 (SKALIERUNG: Rueckweg + Weiter landen bei jeder Fenstergroesse/jedem Breakpoint exakt auf der Karte [Landeplatz live gemessen statt gemerkt]; Resize waehrend Weiter wird vor dem Gleiten nachgezogen; offene Pille passt sich auf Projektseiten beim Skalieren an) · #36 (GALERIE-FIX: Projekt-Galeriebilder immer volle Zellenbreite, gegen schmale Bilder in iOS-Safari beim Erstbesuch) · #35 (PROJEKT-NAVIGATION: Weiter/Zurueck auf der Projektseite -> Home -> Slider ein Projekt weiter -> Oeffnen-Morph ins naechste Projekt; eigenes Tempo-Profil fuer X vs. Weiter [PROJECT_NAV]; Rueckweg in ueberlappenden Phasen mit Easing; Nachbarkarten kommen beim Rueckweg gespiegelt zurueck) ",
   "background:#111;color:#39FF14;font-weight:bold;padding:2px 6px;border-radius:3px"
 );
 // ============================================================================
@@ -1755,7 +1755,7 @@ function initBackgroundTimeline() {
       }
     }
 const BOTTOM_OFFSET = 60; // px: beim Klick weiter nach oben (groesser = hoeher, 0 = unten buendig)
-    // #49 · Kleine Handys: Die Liste ist dort niedriger -- der Eintrag bleibt trotzdem unter der Ueberschrift.
+    // #50 · Kleine Handys: Die Liste ist dort niedriger -- der Eintrag bleibt trotzdem unter der Ueberschrift.
     const frei = container.clientHeight - itemHeight - parseFloat(getComputedStyle(container).paddingTop);
     const targetScroll = itemTop - (container.clientHeight - itemHeight) + Math.min(BOTTOM_OFFSET, frei);
     const maxScroll = container.scrollHeight - container.clientHeight;
@@ -1781,7 +1781,7 @@ const BOTTOM_OFFSET = 60; // px: beim Klick weiter nach oben (groesser = hoeher,
   // #44 · Kommt die Schrift erst nach dem Aufbau an, aendern sich die Zeilenhoehen --
   // Auswahl-Rechteck und Ueberschrift dann noch einmal nachmessen.
   document.fonts?.addEventListener?.("loadingdone", onResize);
-  // #49 · Die Text-Animation (skewUp) zerlegt die Zeilen in Woerter, dadurch kann ein Eintrag eine
+  // #50 · Die Text-Animation (skewUp) zerlegt die Zeilen in Woerter, dadurch kann ein Eintrag eine
   // Zeile kuerzer werden. Dann das Auswahl-Rechteck ebenfalls nachmessen.
   const eintragHoehen = window.ResizeObserver ? new ResizeObserver(onResize) : null;
   items.forEach((item) => eintragHoehen?.observe(item));
@@ -1863,7 +1863,7 @@ const BOTTOM_OFFSET = 60; // px: beim Klick weiter nach oben (groesser = hoeher,
       introStart?.kill();
       window.removeEventListener("resize", onResize);
       document.fonts?.removeEventListener?.("loadingdone", onResize); // #44
-      eintragHoehen?.disconnect(); // #49
+      eintragHoehen?.disconnect(); // #50
       chrome.destroy();
     },
   };
@@ -1988,12 +1988,7 @@ function initSiteMenu() {
   // Ist der Inhalt breiter als der Wert, waechst die Leiste automatisch weiter
   // (Clip-Garantie). Die Eintraege verteilen sich mittig in der Flaeche
   // (CSS: justify-content im Mobile-Block von injectMenuFixCSS).
-  // #49 · LEBENSLAUF: dort liegt die Leiste IM Panel und ist genau so breit wie das Auswahl-Rechteck.
-  const lebenslaufListe = () => isMobile ? document.querySelector('[data-barba-namespace="background"] .timeline_container-large') : null;
-  const MENU_MOBILE_BAR_MIN = () => {
-    const liste = lebenslaufListe();
-    return liste ? Math.max(264, liste.offsetWidth) : window.innerWidth - 40;
-  };
+  const MENU_MOBILE_BAR_MIN = () => window.innerWidth - 40;
 
   // Position macht komplett das CSS (.main-nav-bar: absolute; bottom:100%; left:50%;
   // margin-bottom; z-index:0). Kein JS-Positionieren noetig -- die Leiste haengt am
@@ -2017,8 +2012,6 @@ function initSiteMenu() {
   function fitNavBar() {
     const avail = Math.max(200, window.innerWidth - 20);
     navBar.classList.remove("main-nav-bar--compact");
-    navBar.classList.toggle("main-nav-bar--lebenslauf", !!lebenslaufListe()); // #49
-    navInner.style.removeProperty("--leiste"); // erst die natuerliche Breite messen
     gsap.set(navBar, { width: "auto", height: "auto", maxWidth: "none", minWidth: 0 });
     let w = navBar.offsetWidth;
     if (w > avail) {
@@ -2029,8 +2022,6 @@ function initSiteMenu() {
     // MOBILE: graue Flaeche mindestens so breit wie der Regler oben -- die
     // Eintraege verteilen sich darin mittig (space-evenly aus dem Mobile-CSS).
     if (isMobile) w = Math.max(w, Math.min(Math.round(MENU_MOBILE_BAR_MIN()), avail));
-    // #49 · Eintraege stehen schon beim Aufziehen an ihrem Platz (8 = Innenabstand links + rechts)
-    if (lebenslaufListe()) navInner.style.setProperty("--leiste", w - 8 + "px");
     const h = navBar.offsetHeight;
     // zurueck in den ZU-Zustand -- die Timeline rendert gleich ihre from-Werte
     gsap.set(navBar, { width: MENU_START_WIDTH, height: MENU_START_HEIGHT });
@@ -3114,7 +3105,7 @@ body:has(.lebenslauf-bg) .nav-menu .brand-word {
 /* Handy: das Panel endete 2rem ueber dem unteren Rand -- vor dem Bild waere das eine sichtbare
    Kante. Es laeuft jetzt wie auf dem Desktop bis ganz nach unten durch. */
 @media screen and (max-width: 479px) {
-  /* #49 · Das Panel hatte eine feste Hoehe und schob sich auf niedrigen Bildschirmen (z.B. wenn
+  /* #50 · Das Panel hatte eine feste Hoehe und schob sich auf niedrigen Bildschirmen (z.B. wenn
      Safari seine Leisten zeigt) unter das Logo. Jetzt endet es immer darunter, und die Liste wird
      nur so hoch, dass sie ueber der geoeffneten Menueleiste aufhoert.
      --logo-platz  = Unterkante Logo (66px) + 20px Luft
@@ -3139,32 +3130,11 @@ body:has(.lebenslauf-bg) .nav-menu .brand-word {
     padding-right: 20px;
   }
 }
-/* #49 · sehr niedrige Handys: etwas enger, damit der ausgewaehlte Eintrag ganz zu sehen ist */
+/* #50 · sehr niedrige Handys: etwas enger, damit der ausgewaehlte Eintrag ganz zu sehen ist */
 @media screen and (max-width: 479px) and (max-height: 600px) {
   [data-barba-namespace="background"] {
     --logo-platz: 78px;
     --innen-oben: 1rem;
-  }
-}
-/* #49 · Menueleiste auf der Lebenslauf-Seite (Handy): jeder Eintrag bekommt links und rechts gleich
-   viel Platz, dadurch sind auch die Abstaende zu beiden Enden der Leiste gleich. */
-@media screen and (max-width: 767px) {
-  .main-nav-bar.main-nav-bar--lebenslauf {
-    padding: 6px 4px !important;
-  }
-  .main-nav-bar.main-nav-bar--lebenslauf .main-nav-inner {
-    width: var(--leiste, max-content) !important;
-    gap: 0 !important;
-  }
-  .main-nav-bar.main-nav-bar--lebenslauf .main-nav-link {
-    flex: 1 0 auto !important;
-    width: auto !important;
-    padding: 8px 4px !important;
-    text-align: center;
-  }
-  .main-nav-bar.main-nav-bar--lebenslauf .main-nav-link.main-nav-link--icon {
-    min-width: 0 !important;
-    padding: 5px 4px !important;
   }
 }
 .freie-gallery-wrap {
